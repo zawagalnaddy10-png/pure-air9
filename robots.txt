@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://resonant-caramel-c38929.netlify.app/sitemap.xml
